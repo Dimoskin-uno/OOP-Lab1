@@ -3,7 +3,6 @@ from matrix_xor import MatrixXOR
 class TestMatrixXOR(unittest.TestCase):
     def setUp(self):
         self.obj = MatrixXOR()
-
     def test_xor_result_correct(self):
         A = [
             [12, 45, 78],
